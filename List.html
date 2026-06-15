@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced To-Do List</title>
+  <link rel="stylesheet" href="List.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>🚀 Advanced To-Do List</h2>
+
+    <input type="text" id="task" placeholder="Enter task">
+    <input type="date" id="date">
+
+    <select id="category">
+      <option>Daily</option>
+      <option>Weekly</option>
+      <option>Goal</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+
+    <input type="text" placeholder="Search task..." onkeyup="searchTask(this.value)">
+
+    <div class="filters">
+      <button onclick="filterTask('All')">All</button>
+      <button onclick="filterTask('Daily')">Daily</button>
+      <button onclick="filterTask('Weekly')">Weekly</button>
+      <button onclick="filterTask('Goal')">Goal</button>
+      <button onclick="filterTask('Completed')">Completed</button>
+    </div>
+
+    <button onclick="toggleDark()">🌙 Dark Mode</button>
+
+    <div class="progress">
+      <div id="bar"></div>
+    </div>
+    <p id="percent">0% Completed</p>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script src="List.js"></script>
+</body>
+</html>

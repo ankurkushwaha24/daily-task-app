@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+/* Background Image */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("premium_photo-1676422355992-703feab0d80d.avif");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Dark Mode */
+.dark {
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url("premium_photo-1676422355992-703feab0d80d.avif");
+}
+
+/* Card */
+.container {
+  max-width: 460px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.95);
+  color: black;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.dark .container {
+  background: rgba(30,30,30,0.95);
+  color: white;
+}
+
+h2 {
+  text-align: center;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filters button {
+  width: auto;
+  background: #2196F3;
+  margin: 2px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.dark li {
+  background: #333;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Progress Bar */
+.progress {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+#bar {
+  height: 100%;
+  width: 0%;
+  background: #4CAF50;
+  border-radius: 5px;
+}
